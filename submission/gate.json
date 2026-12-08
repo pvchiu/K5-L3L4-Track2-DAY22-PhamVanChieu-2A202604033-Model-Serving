@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 5,
+ "why": "Chọn ngưỡng ví dụ của đề để giới hạn sai lệch phân phối so với bản BF16, giữ ít nhất 90% token dự đoán hàng đầu trùng nhau và không chấp nhận điểm tiếng Việt giảm quá 5 điểm phần trăm."
 }
