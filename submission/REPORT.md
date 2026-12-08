@@ -1,6 +1,6 @@
 # LAB 22 · Báo cáo: engine + quant nào cho Trợ lý Vận hành trên máy của chúng tôi?
 
-Nhóm: Phạm Văn Chiêu (1 người) · Máy: Windows 11, Intel Core i7-12650H, NVIDIA GeForce RTX 3060 Laptop GPU (6 GiB VRAM), RAM 16 GB · Engine: llama.cpp b12977 (`1579b0254`)
+Nhóm: Phạm Văn Chiêu - 2A202604033 (1 người) · Máy: Windows 11, Intel Core i7-12650H, NVIDIA GeForce RTX 3060 Laptop GPU (6 GiB VRAM), RAM 16 GB · Engine: llama.cpp b12977 (`1579b0254`)
 Model: Qwen3-8B (đối chiếu KV), Qwen3-8B-Q4_K_M (thứ tự prompt), Qwen3-0.6B (quant và sweep cuối) · Ngày đo: 08–09/12/2026
 
 ## Khuyến nghị
